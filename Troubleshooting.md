@@ -1,6 +1,6 @@
 
 # Linux
-## ### Getting emergency mode screen on boot up every time
+## Getting emergency mode screen on boot up every time
 SD Card was not unmount before removed from computer 
 https://ubuntu-mate.community/t/getting-emergency-mode-screen-on-boot-up-every-time/2626/3
 ```
